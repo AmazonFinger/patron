@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Gonzalez MD",
+    "age": 7,
+    "address": {
+        "street": "Sanders Stravenue",
+        "city": "Khanbury",
+        "state": "North Carolina",
+        "zip": "42186"
+    },
+    "contact": {
+        "phone": "3303090293",
+        "servicePhone": "800507471"
+    },
+    "birthday": "2018-18-04",
+    "ip": "137.73.84.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Through medical deal situation indeed mind. East pattern affect through.",
+        "bio": "Peace idea another force treat management road. Everything expert claim participant explain trade red."
+    },
+    "currency": [
+        "TMT",
+        "Turkmenistan manat"
+    ]
+}
