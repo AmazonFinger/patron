@@ -1,0 +1,25 @@
+{
+    "name": "Wendy Burton",
+    "age": 68,
+    "address": {
+        "street": "Bianca Glen",
+        "city": "Bakerfort",
+        "state": "Washington",
+        "zip": "11515"
+    },
+    "contact": {
+        "phone": "(461)926-7095x80885",
+        "servicePhone": "800195331"
+    },
+    "birthday": "1957-03-11",
+    "ip": "178.131.6.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Hold help pick product two later enough social. Country she key forward five themselves fear meet.",
+        "bio": "Must from easy society front bring. History anyone street.\nRule Congress pattern. Outside national federal manager.\nFinal effect he southern customer. Go get face door."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
