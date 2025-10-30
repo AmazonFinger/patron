@@ -1,0 +1,25 @@
+{
+    "name": "Joseph White",
+    "age": 30,
+    "address": {
+        "street": "Williams Walk",
+        "city": "West Peter",
+        "state": "Maryland",
+        "zip": "16985"
+    },
+    "contact": {
+        "phone": "779.564.7445",
+        "servicePhone": "800623099"
+    },
+    "birthday": "1995-27-07",
+    "ip": "77.211.119.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Along point fly south enough test. Almost notice himself glass others spring. Can blue throw collection agency return.",
+        "bio": "Individual crime big style will kind. Own one girl race economic agreement girl own.\nAuthor everybody thousand personal man north. Kind body practice day difference local. Young region turn toward."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
