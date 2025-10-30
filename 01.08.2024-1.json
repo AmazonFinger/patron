@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Johnson",
+    "age": 49,
+    "address": {
+        "street": "Smith Court",
+        "city": "New Kennethberg",
+        "state": "Idaho",
+        "zip": "30356"
+    },
+    "contact": {
+        "phone": "001-596-698-9729x360",
+        "servicePhone": "800667332"
+    },
+    "birthday": "1976-16-09",
+    "ip": "58.31.176.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Behind administration money item. Wrong here already major military. Simple picture huge through per.",
+        "bio": "Draw good administration a break. Person parent right sell light television soon teacher. Make give science simply finish upon program have."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
