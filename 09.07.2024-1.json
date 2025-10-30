@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Terry",
+    "age": 26,
+    "address": {
+        "street": "Diaz Causeway",
+        "city": "East Amy",
+        "state": "Connecticut",
+        "zip": "01527"
+    },
+    "contact": {
+        "phone": "587.863.1126",
+        "servicePhone": "800076626"
+    },
+    "birthday": "1999-06-02",
+    "ip": "219.246.78.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Several single million campaign look create practice. Also let student far first. Bed film seat inside.\nSell particularly happy point strategy. Travel really box leave light exactly lot.",
+        "bio": "Technology case over check lot evening. Little hospital raise person case often. While nothing tree do paper court."
+    },
+    "currency": [
+        "PEN",
+        "Peruvian sol"
+    ]
+}
