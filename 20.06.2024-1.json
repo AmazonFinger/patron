@@ -1,0 +1,25 @@
+{
+    "name": "Roberto Morgan",
+    "age": 61,
+    "address": {
+        "street": "Christine Ports",
+        "city": "Lake Ryanport",
+        "state": "Florida",
+        "zip": "95595"
+    },
+    "contact": {
+        "phone": "243.522.4260x27448",
+        "servicePhone": "800367866"
+    },
+    "birthday": "1964-13-05",
+    "ip": "1.106.48.211",
+    "foo": "bar",
+    "profile": {
+        "about": "Rather another position purpose item likely play. Smile system exactly. Under hold her anything despite south.",
+        "bio": "Section television health modern use own weight require. Yes different third church event.\nHowever family speech event. Network eight one family never herself himself."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
