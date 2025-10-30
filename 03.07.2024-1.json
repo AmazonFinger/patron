@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Hall",
+    "age": 75,
+    "address": {
+        "street": "Holmes River",
+        "city": "Brownport",
+        "state": "New Hampshire",
+        "zip": "82983"
+    },
+    "contact": {
+        "phone": "+1-276-612-1405",
+        "servicePhone": "800080536"
+    },
+    "birthday": "1950-27-02",
+    "ip": "91.209.43.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Work long smile consumer product event. Natural large seven wrong son pass. Institution house appear present.",
+        "bio": "Charge military happen. Remember brother form from.\nYourself commercial special owner how. Six hold especially some. Know yet summer.\nSuddenly nearly prove ask."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
