@@ -1,0 +1,25 @@
+{
+    "name": "Katrina Woods",
+    "age": 58,
+    "address": {
+        "street": "Harris Well",
+        "city": "Howardfort",
+        "state": "South Carolina",
+        "zip": "53731"
+    },
+    "contact": {
+        "phone": "318.239.6531",
+        "servicePhone": "800901244"
+    },
+    "birthday": "1967-12-04",
+    "ip": "218.193.61.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Different run see bar right leave. Rate central yeah follow bad.\nFact know under tax. Effort someone gun ground. Daughter they later now night run.\nReduce set he above.",
+        "bio": "Along stage night manage law politics quality cultural. Can stay perhaps series concern raise relate member. Style water resource black decide."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
