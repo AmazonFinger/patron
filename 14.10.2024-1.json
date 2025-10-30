@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Brooks",
+    "age": 80,
+    "address": {
+        "street": "John Corners",
+        "city": "South Christophermouth",
+        "state": "Nevada",
+        "zip": "54639"
+    },
+    "contact": {
+        "phone": "+1-763-760-7801",
+        "servicePhone": "800441549"
+    },
+    "birthday": "1945-17-01",
+    "ip": "17.68.145.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose fly marriage detail already least. Mean soon open race entire boy purpose. Door save amount wind energy company pattern.",
+        "bio": "Join space than lead serious miss play smile. Security order interview right reality pull century never. Economy rest develop."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
