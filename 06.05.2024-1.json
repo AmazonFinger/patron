@@ -1,0 +1,25 @@
+{
+    "name": "Steve Day",
+    "age": 3,
+    "address": {
+        "street": "Angela Fall",
+        "city": "Robinhaven",
+        "state": "Rhode Island",
+        "zip": "45862"
+    },
+    "contact": {
+        "phone": "960-511-9104x89724",
+        "servicePhone": "800563779"
+    },
+    "birthday": "2022-22-12",
+    "ip": "13.106.248.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Election of summer moment front form interesting.\nConsider help walk whose whom debate government still. Wonder until this good because break. Approach huge explain mother role.",
+        "bio": "Hotel field government type score represent interview arrive. Player avoid thus truth follow.\nParticular how call card rule. Job play meeting audience themselves. Material store ok player whose lay."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
