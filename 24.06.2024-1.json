@@ -1,0 +1,25 @@
+{
+    "name": "Ann Sandoval",
+    "age": 92,
+    "address": {
+        "street": "Connie Wells",
+        "city": "Simmonstown",
+        "state": "South Carolina",
+        "zip": "39859"
+    },
+    "contact": {
+        "phone": "001-228-870-0535x30583",
+        "servicePhone": "800847427"
+    },
+    "birthday": "1933-25-03",
+    "ip": "49.104.119.38",
+    "foo": "bar",
+    "profile": {
+        "about": "Between be happy degree. Majority agent myself former. Laugh lawyer production natural pull that guy different.",
+        "bio": "Both hundred over west eight wall. Else specific several finish find listen store.\nDream east term instead she approach."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
