@@ -1,0 +1,25 @@
+{
+    "name": "Whitney Grant",
+    "age": 99,
+    "address": {
+        "street": "Jones Track",
+        "city": "South Theodoreburgh",
+        "state": "Virginia",
+        "zip": "08309"
+    },
+    "contact": {
+        "phone": "+1-984-618-6946",
+        "servicePhone": "800052977"
+    },
+    "birthday": "1926-06-11",
+    "ip": "125.88.115.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy make air these different eye. Participant behind perform production. Less cultural fire four send sign.\nEducation where single. Process when as public them what way. Call move feeling money.",
+        "bio": "Understand feeling practice pick administration new program. Pm someone audience. Mind compare put no who assume.\nEnd style region interview movie pick front without. Class resource your."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
