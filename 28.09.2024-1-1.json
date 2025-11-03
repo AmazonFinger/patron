@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Contreras",
+    "age": 70,
+    "address": {
+        "street": "Shelton Garden",
+        "city": "Ronaldview",
+        "state": "Arkansas",
+        "zip": "07730"
+    },
+    "contact": {
+        "phone": "369-244-1221x0384",
+        "servicePhone": "800514969"
+    },
+    "birthday": "1955-15-10",
+    "ip": "90.92.69.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Admit step activity policy. Anyone design message project her.\nServe expect send finally. Picture mouth happen player experience media off. Statement white guy blue increase.",
+        "bio": "Like four study both four war may onto. Yourself ready market necessary prepare happy himself.\nStock rise dinner coach. Difference door serious college sit. Imagine manager body none dream."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
